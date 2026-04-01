@@ -1,0 +1,76 @@
+import type { Event } from "../types/Event";
+import type { Attendee } from "../types/Attendee";
+
+const attendeesPool: Attendee[] = [
+    { id: "a1", fullName: "Jean Dupont", team: "Engineering" },
+    { id: "a2", fullName: "Marie Martin", team: "Marketing" },
+    { id: "a3", fullName: "Lucas Bernard", team: "Product" },
+    { id: "a4", fullName: "Sophie Petit", team: "Design" },
+    { id: "a5", fullName: "Thomas Robert", team: "Engineering" },
+    { id: "a6", fullName: "Emma Richard", team: "HR" },
+    { id: "a7", fullName: "Hugo Garcia", team: "Sales" },
+    { id: "a8", fullName: "Chloé Moreau", team: "Support" },
+];
+
+export const initialEvents: Event[] = [
+    {
+        id: "e1",
+        title: "Conférence Tech Bordeaux",
+        description: "Une journée dédiée aux dernières tendances du développement web.",
+        date: "2026-04-15T09:00:00.000Z",
+        location: "Bordeaux, France",
+        capacity: 1,
+        attendees: [],
+        tags: ["tech", "web", "conférence"],
+    },
+    {
+        id: "e2",
+        title: "Afterwork Startup",
+        description: "Rencontre informelle entre entrepreneurs et investisseurs.",
+        date: "2026-04-20T18:30:00.000Z",
+        location: "Paris, France",
+        capacity: 0,
+        attendees: [],
+        tags: ["networking", "startup"],
+    },
+    {
+        id: "e3",
+        title: "Workshop UX/UI",
+        description: "Atelier pratique sur les bonnes pratiques UX/UI.",
+        date: "2026-05-05T10:00:00.000Z",
+        location: "Lyon, France",
+        capacity: 2,
+        attendees: [attendeesPool[3], attendeesPool[7]],
+        tags: ["design", "ux", "atelier"],
+    },
+    {
+        id: "e4",
+        title: "Hackathon 48h",
+        description: "48 heures pour créer un projet innovant en équipe.",
+        date: "2026-06-01T08:00:00.000Z",
+        location: "Toulouse, France",
+        capacity: 8,
+        attendees: [],
+        tags: ["hackathon", "tech", "innovation"],
+    },
+    {
+        id: "e5",
+        title: "Formation Agile",
+        description: "Introduction aux méthodes agiles et Scrum.",
+        date: "2026-04-25T09:30:00.000Z",
+        location: "Nantes, France",
+        capacity: 3,
+        attendees: [attendeesPool[0], attendeesPool[5]],
+        tags: ["agile", "formation"],
+    },
+    {
+        id: "e6",
+        title: "Salon IA & Data",
+        description: "Conférences et stands autour de l’intelligence artificielle.",
+        date: "2026-05-20T09:00:00.000Z",
+        location: "Lille, France",
+        capacity: 10,
+        attendees: [attendeesPool[1], attendeesPool[2], attendeesPool[6]],
+        tags: ["IA", "data", "conférence"],
+    },
+];

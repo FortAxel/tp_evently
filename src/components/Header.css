@@ -1,0 +1,38 @@
+.header {
+  background-color: #1e293b;
+  padding: 15px 30px;
+  color: white;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  font-size: 24px;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #cbd5f5;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.nav-link:hover {
+  background-color: #334155;
+}
+
+.nav-link.active {
+  background-color: #3b82f6;
+  color: white;
+}

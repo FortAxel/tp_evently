@@ -1,0 +1,24 @@
+.event-details {
+  padding: 2rem;
+}
+
+.status {
+  text-align: center;
+  padding: 2rem;
+}
+
+.status.error {
+  color: red;
+}
+
+button {
+  margin: 1rem 0;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+}
+
+.feedback {
+  margin-top: 10px;
+  color: green;
+  font-weight: bold;
+}

@@ -1,0 +1,25 @@
+.event-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  background: white;
+}
+
+.event-title {
+  margin-bottom: 0.5rem;
+}
+
+.event-description {
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.event-tags {
+  margin-top: 0.5rem;
+}
+
+.tag {
+  margin-right: 0.5rem;
+  font-size: 0.85rem;
+  color: #007bff;
+}

@@ -1,0 +1,32 @@
+.notfound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 70vh;
+  text-align: center;
+}
+
+.notfound-title {
+  font-size: 80px;
+  margin: 0;
+  color: #ff4d4f;
+}
+
+.notfound-text {
+  font-size: 20px;
+  margin: 10px 0 20px;
+}
+
+.notfound-link {
+  padding: 10px 20px;
+  background-color: #1890ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.notfound-link:hover {
+  background-color: #1677cc;
+}
